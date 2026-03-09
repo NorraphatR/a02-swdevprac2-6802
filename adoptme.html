@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dog Adoption Form</title>
+<link rel="stylesheet" href="adoptme_styles.css">
+<script src="adoptme.js"></script>
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h1>Dog Adoption Form</h1>
+
+<form id="Adoption Form" name="Adoption Form" onsubmit="return validationData();">
+
+<h2>Personal Information</h2>
+
+<label for="fullname">Full Name</label>
+<input type="text" id="fullname" name="fullname">
+
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone">
+
+<label for="email">Email</label>
+<input type="email" id="email" name="email">
+
+
+<h2>Living Environment</h2>
+
+<label for="address">Address</label>
+<textarea id="address" name="address" rows="4"></textarea>
+
+<label for="residence">Type of Residence</label>
+<select id="residence" name="residence">
+<option value="garden">Garden House</option>
+<option value="detached">Detached House</option>
+<option value="townhome">Townhome</option>
+<option value="condo">Condominium / Dormitory</option>
+</select>
+
+<div class="radio-group">
+<label>Dog Living Area:</label>
+
+<label>
+<input type="radio" name="place" value="inside"> Inside the house
+</label>
+
+<label>
+<input type="radio" name="place" value="outside"> Outside the house
+</label>
+</div>
+
+<label for="pets">Number of current pets</label>
+<input type="number" id="pets" name="pets">
+
+<div class="checkbox">
+<label>
+<input type="checkbox" id="agreement" name="agreement" >
+Submitting this form expresses interest only and does not guarantee dog adoption.
+</label>
+</div>
+
+<button type="submit" class="submit-btn">Submit</button>
+
+</form>
+
+ <div>
+    <p>6833135521 Norraphat Rathasamuth</p>
+</div>
+
+</div>
+</body>
+</html>
